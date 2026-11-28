@@ -196,16 +196,14 @@
 
         <div class="p-6 sm:p-8">
           <!-- TAB 1: LOGIN PESERTA RAPAT -->
-          <form id="formLoginPeserta" onsubmit="handleLoginPeserta(event)" class="space-y-4 animate-view">
-            <div>
-              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Masukkan NIDN / NIP</label>
-              <div class="relative">
-                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
-                  <i data-lucide="id-card" class="w-4 h-4"></i>
-                </span>
-              </div>
-              <p class="text-[11px] text-slate-500 mt-1.5">Ketik NIDN/NIP Anda atau cari nama dari daftar peserta terdaftar.</p>
-            </div>
+         <input
+  type="text"
+  id="loginNidnInput"
+  required
+  autocomplete="off"
+  placeholder="Ketik NIDN / NIP Anda..."
+  class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 outline-none text-sm transition"
+/>
 
             <button type="submit" id="btnSubmitLoginPeserta" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm shadow-emerald-600/20 transition flex items-center justify-center gap-2">
               <span>Masuk ke Dashboard Absensi</span>
